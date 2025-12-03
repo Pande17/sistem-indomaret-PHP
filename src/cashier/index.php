@@ -208,7 +208,7 @@
           <div class="w-12 h-12 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 text-white font-bold text-lg flex items-center justify-center shadow-lg">ID</div>
           <div>
             <h1 class="text-xl font-bold text-white">Indomaret POS</h1>
-            <p class="text-sm text-gray-400">Dashboard</p>
+            <p class="text-sm text-gray-400">Cashier</p>
           </div>
         </a>
 
