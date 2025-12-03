@@ -47,10 +47,10 @@ function idr($val) {
     <aside class="w-64 bg-gray-800 p-6 hidden md:flex flex-col justify-between shadow-2xl border-r border-gray-700">
       <div>
         <a href="../../index.php" class="flex items-center gap-3 mb-10">
-          <div class="w-12 h-12 rounded-full bg-blue-600 text-white font-bold text-lg flex items-center justify-center shadow-md">ID</div>
+          <div class="w-12 h-12 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 text-white font-bold text-lg flex items-center justify-center shadow-lg">ID</div>
           <div>
-            <h1 class="text-xl font-bold text-gray-900">Indomaret POS</h1>
-            <p class="text-sm text-gray-500">Dashboard</p>
+            <h1 class="text-xl font-bold text-white">Indomaret POS</h1>
+            <p class="text-sm text-gray-400">Dashboard</p>
           </div>
         </a>
 
